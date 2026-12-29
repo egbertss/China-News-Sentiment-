@@ -1,0 +1,11 @@
+google-genai
+yfinance
+akshare
+statsmodels
+scikit-learn
+scipy
+openpyxl
+pandas
+numpy
+matplotlib
+requests
